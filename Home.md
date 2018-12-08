@@ -17,10 +17,10 @@ Once you access to the module you will see the interface containing all the curr
 The interface contains a set of tools which will help you to locate, modify and create new elements as well as you will be able to remove entries as well by using the proper controls created for it:
 
 
-The search systems is based in the Mark plugin created for jQuery which performs a basic string search every time you enter a value in the search box:
+The search system comes with the Mark plugin as well as some custom others which performs a basic string search and filter every time you enter a value in the search box or presses the filter buttons right next to the labels:
 
 ![Screenshot 4](http://www.jmendoza.es/github/translator/scr_5.png)
 
-Only the language declared as Master language will show the Add control represented in the below image, which will allow you to create new entries that will be automatically propagated to the rest of language file once you access them to perform or declare the corresponden value in every single language:
+Only the language declared as Master language will show the 'Add new element' control represented in the below image, which will allow you to create new entries that will be automatically propagated to the rest of language file once you access them to perform or declare the corresponden value in every single language:
 
 ![Screenshot 6](http://www.jmendoza.es/github/translator/scr_6.png)
