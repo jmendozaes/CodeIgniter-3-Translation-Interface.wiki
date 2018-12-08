@@ -31,7 +31,7 @@ The interface contains a group of tools which will help you to locate, modify an
 
 ![Screenshot 3](http://www.jmendoza.es/github/translator/scr_4.png)
 
-The search system comes with the Mark plugin as well as some custom others which performs a basic string search and filter every time you enter a value in the search box or presses the filter buttons right next to the labels:
+The search system comes with the Mark plugin as well as some custom others which performs a basic string search and filter every time you enter a value in the search box or press the filter buttons right next to the labels:
 
 ![Screenshot 6](http://www.jmendoza.es/github/translator/scr_6.png)
 
