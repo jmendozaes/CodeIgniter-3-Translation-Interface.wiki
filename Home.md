@@ -7,7 +7,7 @@ http://your-website.com/translator
 
 Once you access you will see the current configured languages as a set of buttons:
 
-![Screenshot 2](http://www.jmendoza.es/github/translator/scr_3.png)
+![Screenshot 2](http://www.jmendoza.es/github/translator/scr_2.png)
 
 When pressing any of them, you will see all the current modules configured in your local translation as a set of buttons with the file label set as name:
 ![Screenshot 3](http://www.jmendoza.es/github/translator/scr_4.png)
