@@ -1,3 +1,7 @@
+![Screenshot 1](http://www.jmendoza.es/github/translator/scr_1.png)
+***
+
+
 # First step
 
 Once added all the files contained in the application folder:
@@ -6,8 +10,6 @@ Once added all the files contained in the application folder:
 
 It will generate a new route called:
 http://your-website.com/translator
-
-![Screenshot 1](http://www.jmendoza.es/github/translator/scr_1.png)
 
 # Selecting a language file
 
