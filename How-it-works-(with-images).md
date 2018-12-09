@@ -11,6 +11,8 @@ Once added all the files contained in the application folder:
 It will generate a new route called:
 http://your-website.com/translator
 
+Make sure you **apply writting permisions to all translation files** in order to generate automatic backups and apply modifications to the translation files.
+
 # Selecting a language file
 
 Once you access you will see the current configured languages as a set of buttons:
