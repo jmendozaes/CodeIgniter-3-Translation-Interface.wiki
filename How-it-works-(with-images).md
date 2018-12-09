@@ -1,4 +1,4 @@
-![Screenshot 1](http://www.jmendoza.es/github/translator/sscr_1.png)
+![Screenshot 1](http://www.jmendoza.es/github/translator/ssscr_1.png)
 ***
 
 
